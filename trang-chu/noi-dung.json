@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "2026-11-30",
+  "cap_nhat": "2026-12-02",
   "ghi_chu": "Dữ liệu cho các khu trên trang chủ sandongon.vn (thẻ GTM giao diện v2). Chỉ ghi chương trình/tin có thật, không ghi giá, không bịa % giảm. Ảnh nằm trong trang-chu/the và trang-chu/anh. Ảnh kho thật chỉ dùng ở tin Giới thiệu (không lặp ở thẻ khuyến mãi/tin khác).",
   "khuyen_mai": [
     {
@@ -24,6 +24,13 @@
     }
   ],
   "tin_tuc": [
+    {
+      "tieu_de": "Cây thông Noel đã có: 1m5, 1m8, 2m1, 2m4",
+      "mo_ta": "Cây thông Noel nhiều chiều cao cho căn hộ, phòng khách đến sảnh, cửa hàng. Đo trần nhà, chừa chỗ gắn ngôi sao trên ngọn để chọn cây vừa vặn.",
+      "url": "/cay-thong-noel-1m8_p142400",
+      "anh": "https://sitemap.sandongon.com/trang-chu/anh/2026-12-02-tin-cay-thong-noel.jpg",
+      "ngay": "2026-12-02"
+    },
     {
       "tieu_de": "Săn Đồ Ngon – kho hàng Hà Nội, giao toàn quốc",
       "mo_ta": "Hộ kinh doanh Viên Thế Đức (MST 8151003159), website đã thông báo với Bộ Công Thương. Hàng được kiểm, đóng gói tại kho Hà Nội và giao toàn quốc, thanh toán khi nhận hàng.",
