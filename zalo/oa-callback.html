@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Săn Đồ Ngon – kết nối Zalo OA</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:520px;margin:48px auto;padding:0 16px;color:#222}b{color:#d9480f}</style>
+</head>
+<body>
+<h1>Kết nối Zalo OA</h1>
+<p id="tt">Đang gửi mã cấp quyền…</p>
+<script>
+/* Trang nhận callback cấp quyền OA của ứng dụng "Bao Don SANDONGON".
+   Chỉ chuyển code + state sang Apps Script "San Do Ngon - Bao don"; Apps Script dùng khóa bí mật (không có ở đây)
+   để đổi lấy token. Code không dùng được nếu không có khóa bí mật và hết hạn sau vài phút. */
+(function () {
+  var q = new URLSearchParams(location.search);
+  var code = q.get('code') || '', state = q.get('state') || '', oa = q.get('oa_id') || '';
+  history.replaceState(null, '', location.pathname);
+  var tt = document.getElementById('tt');
+  if (!code) { tt.textContent = 'Không có mã cấp quyền trong đường dẫn.'; return; }
+  fetch('https://script.google.com/macros/s/AKfycbzke2VPuxc6hlCVtgFq58LMig955t9qQnnHlIUMt97K40fEkgpupn3QtWT6oFBO2Q4myg/exec', {
+    method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+    body: JSON.stringify({ zaloCode: code, state: state, oaId: oa })
+  }).then(function () {
+    tt.innerHTML = '<b>Đã gửi.</b> Bạn có thể đóng trang này. Kết quả ghi trong sheet NhatKy.';
+  }).catch(function () { tt.textContent = 'Gửi không được, hãy cấp quyền lại.'; });
+})();
+</script>
+</body>
+</html>
