@@ -1,0 +1,31 @@
+<script>
+/* Mô tả sản phẩm từ thư viện chung (dịch vụ web con, 15/12/2026). Trang _p<ID>: thay nội dung khung dưới
+   "Chi tiết sản phẩm" bằng mô tả trong thư viện nếu có; món chưa có trong thư viện giữ mô tả gốc.
+   Không đổi bố cục phía trên màn hình đầu (khung mô tả nằm dưới ảnh, giá, nút Mua). */
+(function(){
+  if(window.__dvMoTa)return; window.__dvMoTa=1;
+  var BASE='https://sitemap.sandongon.com/dich-vu/hungblack.vn/mo-ta/', cache={}, dang=null, hen=0;
+  function idTrang(){var m=location.pathname.match(/_p(\d+)\/?$/);return m?m[1]:null;}
+  function khung(){
+    var hs=document.querySelectorAll('div.text-lg.font-bold');
+    for(var i=0;i<hs.length;i++){if(/Chi tiết sản phẩm/.test(hs[i].textContent))return hs[i].nextElementSibling;}
+    return null;
+  }
+  function ap(){
+    hen=0; var id=idTrang(); if(!id)return;
+    if(!(id in cache)){
+      if(dang===id)return; dang=id;
+      fetch(BASE+id+'.json',{cache:'force-cache'}).then(function(r){return r.ok?r.json():null;})
+        .then(function(j){cache[id]=j&&j.html?j.html:'';dang=null;ap();})
+        .catch(function(){cache[id]='';dang=null;});
+      return;
+    }
+    var h=cache[id], k=khung(); if(!h||!k)return;
+    if(k.querySelector('[data-dv-mo-ta="'+id+'"]'))return;
+    k.innerHTML='<div data-dv-mo-ta="'+id+'">'+h+'</div>';
+  }
+  function hoan(){if(!hen){hen=1;requestAnimationFrame(ap);}}
+  new MutationObserver(hoan).observe(document.documentElement,{childList:true,subtree:true});
+  ap();
+})();
+</script>
