@@ -69,6 +69,12 @@
   ],
   "kien_thuc": [
     {
+      "tieu_de": "Cách chọn máy làm sữa hạt cho gia đình",
+      "url": "/bai-viet/lien-he/cach-chon-may-lam-sua-hat-cho-gia-dinh",
+      "anh": "https://sitemap.sandongon.com/trang-chu/anh/bai-may-lam-sua-hat.jpg",
+      "ngay": "2026-12-18"
+    },
+    {
       "tieu_de": "Cách chọn máy sấy tóc cho gia đình mùa lạnh",
       "url": "/bai-viet/lien-he/cach-chon-may-say-toc-cho-gia-dinh-mua-lanh",
       "anh": "https://sitemap.sandongon.com/trang-chu/anh/bai-may-say-toc.jpg",
@@ -115,12 +121,6 @@
       "url": "/bai-viet/lien-he/cach-chon-may-hut-am-theo-dien-tich-phong",
       "anh": "https://sitemap.sandongon.com/trang-chu/anh/bai-may-hut-am.jpg",
       "ngay": "2026-12-02"
-    },
-    {
-      "tieu_de": "Cách đọc tem sạc dự phòng",
-      "url": "/bai-viet/lien-he/cach-doc-tem-sac-du-phong",
-      "anh": "https://sitemap.sandongon.com/trang-chu/anh/bai-sac-du-phong.jpg",
-      "ngay": "2026-11-28"
     }
   ]
 }
