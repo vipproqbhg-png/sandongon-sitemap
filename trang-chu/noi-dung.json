@@ -25,6 +25,13 @@
   ],
   "tin_tuc": [
     {
+      "tieu_de": "Cuối năm nhiều đơn: tra cứu đơn và tránh giả shipper",
+      "mo_ta": "Tra cứu đơn qua Zalo OA bằng mã đơn, mã vận đơn hoặc số điện thoại. Shop không bao giờ đòi mật khẩu, OTP hay chuyển thêm tiền; shipper thu sai số tiền thì bạn được từ chối nhận.",
+      "url": "/bai-viet/thong-tin-ho-tro/tra-cuu-don-hang",
+      "anh": "https://sitemap.sandongon.com/trang-chu/anh/2026-12-29-tin-tra-cuu-don.jpg",
+      "ngay": "2026-12-29"
+    },
+    {
       "tieu_de": "Đổi ý trong 15 ngày vẫn được đổi trả",
       "mo_ta": "Mua quà cuối năm không vừa ý vẫn đổi trả được trong 15 ngày, shop chịu phí gửi trả và gửi lại. Giữ nguyên tem, hộp và quay video mở hàng đủ 6 mặt.",
       "url": "/bai-viet/thong-tin-ho-tro/chinh-sach-doi-tra",
@@ -57,13 +64,6 @@
       "mo_ta": "Nhóm hàng giữ ấm và chống nồm cho mùa lạnh đã có trên web. Xem bài hướng dẫn chọn máy sưởi an toàn cho phòng ngủ trước khi mua.",
       "url": "/may-hut-am-tao-am-may-suoi_c64",
       "anh": "https://sitemap.sandongon.com/trang-chu/anh/tin-hang-dong.jpg",
-      "ngay": "2026-11-28"
-    },
-    {
-      "tieu_de": "Flash Sale trên sandongon.vn",
-      "mo_ta": "Các món Flash Sale hiện ngay trên trang chủ, kèm đồng hồ đếm ngược và thanh số suất đã bán. Xem tất cả món đang giảm giá trong trang Flash Sale.",
-      "url": "/flash-sale",
-      "anh": "https://sitemap.sandongon.com/trang-chu/anh/2026-11-30-tin-flash-sale.jpg",
       "ngay": "2026-11-28"
     }
   ],
